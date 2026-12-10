@@ -5,9 +5,9 @@
 ## 正在进行的项目
 
 - WenOS —— 一个使用 Rust、C++ 和汇编开发的操作系统。
-- [WBuild](https://github.com/wjm13206/WBuild) —— 构建工具。
-- [WenBlog](https://github.com/wjm13206/WenBlog) —— 一个用 php 开发的个人博客平台。
-- [ThubX](https://github.com/wjm13206/THubX) —— 一个功能强大的 Roblox 多功能工具集
+- [WBuild](https://github.com/f0988/WBuild) —— 构建工具。
+- [WenBlog](https://github.com/f0988/WenBlog) —— 一个用 php 开发的个人博客平台。
+- [ThubX](https://github.com/f0988/THubX) —— 一个功能强大的 Roblox 多功能工具集
 
 ## 在 GitHub 的精神状态
 
@@ -25,15 +25,15 @@
 
 <picture>
   <source
-    srcset="https://github-stats-extended.vercel.app/api?username=wjm13206&amp;include_all_commits=true&amp;theme=light_github&amp;locale=cn"
+    srcset="https://github-stats-extended.vercel.app/api?username=f0988&amp;include_all_commits=true&amp;theme=light_github&amp;locale=cn"
     media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
   />
   <source
-    srcset="https://github-stats-extended.vercel.app/api?username=wjm13206&amp;include_all_commits=true&amp;theme=dark&amp;locale=cn"
+    srcset="https://github-stats-extended.vercel.app/api?username=f0988&amp;include_all_commits=true&amp;theme=dark&amp;locale=cn"
     media="(prefers-color-scheme: dark)"
   />
   <img
-    src="https://github-stats-extended.vercel.app/api?username=wjm13206&amp;include_all_commits=true&amp;theme=light_github&amp;locale=cn"
+    src="https://github-stats-extended.vercel.app/api?username=f0988&amp;include_all_commits=true&amp;theme=light_github&amp;locale=cn"
     alt="GitHub 统计信息"
   />
 </picture>
