@@ -40,15 +40,15 @@
 
 <picture>
   <source
-    srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=wjm13206&amp;locale=cn&amp;layout=compact&amp;theme=dark"
+    srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=f0988&amp;locale=cn&amp;layout=compact&amp;theme=dark"
     media="(prefers-color-scheme: dark)"
   />
   <source
-    srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=wjm13206&amp;locale=cn&amp;layout=compact&amp;theme=default"
+    srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=f0988&amp;locale=cn&amp;layout=compact&amp;theme=default"
     media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
   />
   <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=wjm13206&amp;locale=cn&amp;layout=compact"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=f0988&amp;locale=cn&amp;layout=compact"
     alt="最常使用的编程语言"
   />
 </picture>
